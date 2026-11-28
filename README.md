@@ -20,46 +20,35 @@ I am open to opportunities where I can contribute, learn and grow with a good te
 
 ---
 
-<details>
-<summary><b>🛠️ What I Do</b></summary>
+## 🛠️ What I Do
 
-<br>
+- Designing system architecture and planning applications that can scale
+- Building REST APIs and structuring backends into clean, maintainable layers
+- Modelling relational and document databases with PostgreSQL and MongoDB
+- Integrating payment gateways, media storage and email services
+- Containerising apps with Docker and deploying them on VPS hosting
+- Developing full-stack apps with the MERN stack and Next.js
+- Teaching programming to young learners
 
-Designing system architecture and planning applications that can scale<br>
-Building REST APIs and structuring backends into clean, maintainable layers<br>
-Modelling relational and document databases with PostgreSQL and MongoDB<br>
-Integrating payment gateways, media storage and email services<br>
-Containerising apps with Docker and deploying them on VPS hosting<br>
-Developing full-stack apps with the MERN stack and Next.js<br>
-Teaching programming to young learners
+---
 
-</details>
+## 🚀 What I've Been Working On
 
-<details>
-<summary><b>🚀 What I've Been Working On</b></summary>
+- Backend services and REST APIs for e-commerce and payment-driven platforms
+- Layered backend architecture and PostgreSQL database design with Prisma
+- Payment gateway integrations for local and international customers
+- Full-stack MERN applications built and deployed to live users
+- Teaching programming to young learners, from HTML and CSS to JavaScript
 
-<br>
+---
 
-Backend services and REST APIs for e-commerce and payment-driven platforms<br>
-Layered backend architecture and PostgreSQL database design with Prisma<br>
-Payment gateway integrations for local and international customers<br>
-Full-stack MERN applications built and deployed to live users<br>
-Teaching programming to young learners, from HTML and CSS to JavaScript
+## 🎓 Academic Background
 
-</details>
-
-<details>
-<summary><b>🎓 Academic Background</b></summary>
-
-<br>
-
-**Higher National Diploma (HND), Computer Science:** The Federal Polytechnic, Ilaro (2026)<br>
-**National Diploma (ND), Computer Science:** The Federal Polytechnic, Ilaro (2023)<br>
-**Cisco CCNA, Courses 1 to 3:** Networking fundamentals
+- **Higher National Diploma (HND), Computer Science:** The Federal Polytechnic, Ilaro (2026)
+- **National Diploma (ND), Computer Science:** The Federal Polytechnic, Ilaro (2023)
+- **Cisco CCNA, Courses 1 to 3:** Networking fundamentals
 
 Strong foundation in full-stack web development, system architecture and design, databases (PostgreSQL and MongoDB), and computer networking.
-
-</details>
 
 ---
 
