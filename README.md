@@ -55,8 +55,8 @@ I'm open to opportunities where I can contribute, learn and grow with a good tea
 
 ## 🎓 Education
 
-- **Higher National Diploma (HND), Software and Web Technology:** The Federal Polytechnic, Ilaro (2026), CGPA 3.69/4.00
-- **National Diploma (ND):** The Federal Polytechnic, Ilaro (2023), CGPA 3.50/4.00
+- **Higher National Diploma (HND), Software and Web Technology:** The Federal Polytechnic, Ilaro (2026)
+- **National Diploma (ND):** The Federal Polytechnic, Ilaro (2023)
 - **Cisco CCNA, Courses 1 to 3:** Networking fundamentals
 
 ---
