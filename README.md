@@ -1,76 +1,63 @@
 <h1 align="center">Hi👋, I'm Ohireimen Confidence</h1>
 
 <p align="center">
-  <b>Full-Stack Developer | System Architecture | REST APIs | Lagos, Nigeria</b>
+  <b>Backend-Focused Full-Stack Developer | REST APIs | PostgreSQL | Lagos, Nigeria</b>
 </p>
 
 <p align="center">
-  I design and build software systems, and I teach programming to young people.
+  I design REST APIs and layered backends on PostgreSQL, integrate payment gateways, and teach web development to young learners.
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a Computer Science graduate of The Federal Polytechnic, Ilaro. I build full-stack applications with a focus on system architecture, scalable design and clean REST APIs that can serve both web and mobile products.
+I'm a backend-focused full-stack developer in Lagos with an HND in Software and Web Technology from The Federal Polytechnic, Ilaro. I build systems with clean architecture and REST APIs that serve both web and mobile products.
 
-I also teach HTML, CSS and JavaScript to children as a web development instructor. Teaching has taught me to break down hard ideas and write code that other people can read and maintain.
+I also teach HTML, CSS and JavaScript to children as a web development instructor. Teaching taught me to break down hard ideas and write code that other people can read and maintain.
 
-I am open to opportunities where I can contribute, learn and grow with a good team.
+I'm open to opportunities where I can contribute, learn and grow with a good team.
 
 ---
 
 ## 🛠️ What I Do
 
-- Designing system architecture and planning applications that can scale
-- Building REST APIs and structuring backends into clean, maintainable layers
-- Modelling relational and document databases with PostgreSQL and MongoDB
-- Integrating payment gateways, media storage and email services
-- Containerising apps with Docker and deploying them on VPS hosting
-- Developing full-stack apps with the MERN stack and Next.js
-- Teaching programming to young learners
+- Design REST APIs and structure backends into clean, maintainable layers
+- Model relational and document databases with PostgreSQL, Prisma and MongoDB
+- Integrate payment gateways, media storage and email services
+- Containerise apps with Docker and deploy them on VPS hosting
+- Build full-stack apps with the MERN stack and Next.js
+- Teach programming to young learners, from HTML and CSS to JavaScript
 
 ---
 
-## 🚀 What I've Been Working On
+## 🌐 Projects
 
-- Backend services and REST APIs for e-commerce and payment-driven platforms
-- Layered backend architecture and PostgreSQL database design with Prisma
-- Payment gateway integrations for local and international customers
-- Full-stack MERN applications built and deployed to live users
-- Teaching programming to young learners, from HTML and CSS to JavaScript
-
----
-
-## 🎓 Academic Background
-
-- **Higher National Diploma (HND), Computer Science:** The Federal Polytechnic, Ilaro (2026)
-- **National Diploma (ND), Computer Science:** The Federal Polytechnic, Ilaro (2023)
-- **Cisco CCNA, Courses 1 to 3:** Networking fundamentals
-
-Strong foundation in full-stack web development, system architecture and design, databases (PostgreSQL and MongoDB), and computer networking.
+**Recycled Materials Marketplace:** Marketplace for buying and selling recycled materials. [Live demo](https://recycled-materials-marketplace.vercel.app/)<br>
+**Tutor Pairing System:** Matches learners with tutors. [Live demo](https://tutor-pairing-system.vercel.app/)<br>
+**CivicApp:** Civic participation platform for youth communities. [Live demo](https://civicapp-tawny.vercel.app/)<br>
+**InsiderJobs:** Job listing and application platform. [GitHub](https://github.com/ConfidenceStanley/InsiderJobs)<br>
+**PlagiaGuard:** Plagiarism detection tool. [GitHub](https://github.com/ConfidenceStanley/PlagiaGuard)<br>
+**QR Code Attendance System:** Attendance tracking with QR codes. [GitHub](https://github.com/ConfidenceStanley/qr-attendance-system)
 
 ---
 
 ## 💻 Tech Stack
 
 **Languages:** JavaScript, Python, Java<br>
-**Frontend:** React, Next.js, Tailwind CSS<br>
 **Backend:** Node.js, Express.js, REST APIs<br>
 **Databases:** PostgreSQL, MongoDB, Prisma ORM<br>
+**Frontend:** React, Next.js, Tailwind CSS<br>
 **Deployment:** Docker, VPS hosting<br>
 **Tools:** Git, GitHub, Postman
 
 ---
 
-## 🌐 Projects
+## 🎓 Education
 
-**Recycled Materials Marketplace:** [Live demo](https://recycled-materials-marketplace.vercel.app/)<br>
-**Tutor Pairing System:** [Live demo](https://tutor-pairing-system.vercel.app/)<br>
-**CivicApp:** [Live demo](https://civicapp-tawny.vercel.app/)<br>
-**InsiderJobs:** [GitHub](https://github.com/ConfidenceStanley/InsiderJobs)<br>
-**PlagiaGuard:** [GitHub](https://github.com/ConfidenceStanley/PlagiaGuard)<br>
-**QR Code Attendance System:** [GitHub](https://github.com/ConfidenceStanley/qr-attendance-system)
+- **Higher National Diploma (HND), Software and Web Technology:** The Federal Polytechnic, Ilaro (2026), CGPA 3.69/4.00
+- **National Diploma (ND):** The Federal Polytechnic, Ilaro (2023), CGPA 3.50/4.00
+- **Cisco CCNA, Courses 1 to 3:** Networking fundamentals
 
 ---
 
@@ -79,5 +66,5 @@ Strong foundation in full-stack web development, system architecture and design,
 [Email](mailto:confidenceohireimen@gmail.com) | [LinkedIn](https://www.linkedin.com/in/confidenceohireimen)
 
 <p align="center">
-  <i>Thanks for stopping by. If you have a role or a project that fits, I would love to hear from you.</i>
+  <i>If you have a role or a project that fits, I'd love to hear from you.</i>
 </p>
